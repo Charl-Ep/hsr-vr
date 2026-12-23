@@ -1,0 +1,4 @@
+LIBRARY HksrVrDevSimRuntime
+EXPORTS
+    xrNegotiateLoaderRuntimeInterface
+    xrGetInstanceProcAddr

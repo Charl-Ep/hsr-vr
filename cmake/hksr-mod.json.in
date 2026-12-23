@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "hsr-vr",
+  "name": "HKSR VR",
+  "version": "@PROJECT_VERSION@",
+  "display_version": "@HKSR_VR_DISPLAY_VERSION@",
+  "entry_dll": "Hksr.Vr.dll",
+  "load_order": 100,
+  "requires": {
+    "modhost": ">=1.0.0",
+    "hksr_api": ">=@HksrApi_VERSION@"
+  },
+  "preserve_paths": [
+    "hksr-vr-settings.ini",
+    "hksr-vr-settings.json",
+    "hksr_vr_settings.ini",
+    "hksr_vr_settings.json"
+  ],
+  "update": {
+    "manifest_urls": [
+      "https://github.com/Charl-Ep/hsr-vr/releases/latest/download/manifest.json",
+      "https://sourceforge.net/projects/hksr-mods/files/hsr-vr/latest/manifest.json/download"
+    ],
+    "public_key_hex": "66140e5ef51902545588c56cd3d567b59416606700f264cc5120024b1f06a973"
+  }
+}
